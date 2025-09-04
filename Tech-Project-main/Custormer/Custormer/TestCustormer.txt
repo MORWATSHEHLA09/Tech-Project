@@ -1,0 +1,17 @@
+package customer;
+
+import java.util.Scanner;
+import javax.swing.JOptionPane;
+
+public class testCustomer {
+
+    public static void main(String[] arg) {
+       Customer cust = new Customer();
+       
+       cust.setCustomerName();
+       cust.setContactNumber();
+       cust.setProductPrice();
+       cust.setNumberOfMonths();
+       
+    }
+}
